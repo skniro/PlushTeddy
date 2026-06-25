@@ -17,7 +17,7 @@ import org.skniro.plush_teddy.block.init.*;
 import java.util.function.Function;
 
 public class MapleFurnitureBlocks {
-    public static final Block TEDDY_BEAR_NORMAL = registerBlock("teddy_bear_normal", BaseTeddyBearBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.BROWN_WOOL).noOcclusion().noCollision().strength(1.0F).ignitedByLava());
+    public static final Block TEDDY_BEAR_NORMAL = registerBlock("teddy_bear_normal", BaseTeddyBearBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.WOOL.brown()).noOcclusion().noCollision().strength(1.0F).ignitedByLava());
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> factory, BlockBehaviour.Properties settings) {
         Block block = (Block)factory.apply(settings.setId(keyOf(name)));
