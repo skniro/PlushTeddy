@@ -14,7 +14,7 @@
         "has_the_recipe": {
             "trigger": "minecraft:recipe_unlocked",
             "conditions": {
-                "recipe": "plush_teddy:teddy_bear_normal"
+                "recipes": "plush_teddy:teddy_bear/teddy_bear_normal"
             }
         }
     },
@@ -26,7 +26,7 @@
     ],
     "rewards": {
         "recipes": [
-            "plush_teddy:teddy_bear_normal"
+            "plush_teddy:teddy_bear/teddy_bear_normal"
         ]
     }
 }
